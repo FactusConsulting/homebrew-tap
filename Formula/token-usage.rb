@@ -11,8 +11,8 @@
 class TokenUsage < Formula
   desc "Ship ccusage daily aggregates to a self-hosted Langfuse instance"
   homepage "https://github.com/FactusConsulting/token-usage"
-  url "https://github.com/FactusConsulting/token-usage/releases/download/v0.2.12/token-usage-0.2.12.tar.gz"
-  sha256 "3e394802307b01545e8835fe47accbb7b7cf9147d85dcc4e529236f31e192b27"
+  url "https://github.com/FactusConsulting/token-usage/releases/download/v0.2.13/token-usage-0.2.13.tar.gz"
+  sha256 "f7056311f1002fd21aca34995f37e417b8e995babed51d4f81b6b448b911d755"
   license "MIT"
   version "0.2.12"
 
