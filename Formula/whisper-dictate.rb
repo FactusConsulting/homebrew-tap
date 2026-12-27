@@ -1,8 +1,8 @@
 class WhisperDictate < Formula
   desc "Local push-to-talk dictation -- speak prompts instead of typing them"
   homepage "https://github.com/FactusConsulting/whisper-dictate"
-  url "https://github.com/FactusConsulting/whisper-dictate/releases/download/v4.1.5/whisper-dictate-linux-4.1.5.zip"
-  sha256 "c7982f7cfa2765d518c6cdb92289e6c9b962c72c1b1954f4b4b33137d9ea2823"
+  url "https://github.com/FactusConsulting/whisper-dictate/releases/download/v4.2.1/whisper-dictate-linux-4.2.1.zip"
+  sha256 "166626014f541f622a50448493f839bf7e1f4dfe2ada054c944e17df93781b93"
   license "MIT"
 
   depends_on "portaudio"
