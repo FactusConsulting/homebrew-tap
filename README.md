@@ -16,7 +16,7 @@ brew tap factusconsulting/tap
 | [`llmprobe`](https://github.com/FactusConsulting/llmprobe) | Probe OpenAI-compatible LLM endpoints — ping, models, test, stream, capabilities |
 | [`inferstat`](https://github.com/FactusConsulting/inferstat) | Inspect llama.cpp / vLLM / Ollama inference servers — health, models, slots, metrics |
 | [`certwatch`](https://github.com/FactusConsulting/certwatch) | Monitor SSL/TLS certificate expiry across many hosts |
-| [`token-usage`](https://github.com/FactusConsulting/token-usage) | Token usage reporting |
+| [`token-usage`](https://github.com/FactusConsulting/token-usage) | Cross-machine LLM token-usage tracking — ccusage installers per OS + shim that ships data to self-hosted Langfuse |
 
 Example:
 
