@@ -1,7 +1,7 @@
 # token-usage Homebrew formula.
 #
 # Lives in this repo as a TEMPLATE. The release workflow substitutes
-# 0.2.14 and 3ff2efd87d17668eb77b1fccffabe725ced385a8629b9b11aa3c2478f66e51a4 and PRs the resulting file into
+# 0.2.15 and 56c0855a088ce1d6b48b5a9c10bd2dbf2f2a53446bde2cc24b51470e456c7f80 and PRs the resulting file into
 # FactusConsulting/homebrew-tap (NOT homebrew-tools).
 #
 # Works on both macOS and Linux (brew on Linux).
@@ -11,10 +11,10 @@
 class TokenUsage < Formula
   desc "Ship ccusage daily aggregates to a self-hosted Langfuse instance"
   homepage "https://github.com/FactusConsulting/token-usage"
-  url "https://github.com/FactusConsulting/token-usage/releases/download/v0.2.14/token-usage-0.2.14.tar.gz"
-  sha256 "3ff2efd87d17668eb77b1fccffabe725ced385a8629b9b11aa3c2478f66e51a4"
+  url "https://github.com/FactusConsulting/token-usage/releases/download/v0.2.15/token-usage-0.2.15.tar.gz"
+  sha256 "56c0855a088ce1d6b48b5a9c10bd2dbf2f2a53446bde2cc24b51470e456c7f80"
   license "MIT"
-  version "0.2.14"
+  version "0.2.15"
 
   depends_on "node"
   depends_on "python@3.12"
